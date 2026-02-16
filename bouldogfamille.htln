@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BulldogFamille - Lignée Bulldog Français</title>
+  <style>
+    :root{
+      --bg: #f6f4f0;
+      --card: #ffffff;
+      --text: #2c2c2c;
+      --accent: #4a6cff;
+      --muted: #6b6b6b;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:Arial, Helvetica, sans-serif;line-height:1.6}
+    header{background:linear-gradient(135deg,#4a6cff,#7aa9ff);color:white;padding:40px 20px;text-align:center}
+    header h1{margin:0;font-size:2.2rem}
+    header p{margin:8px 0 0;font-size:1.05rem;opacity:.95}
+    .container{max-width:1100px;margin:40px auto;padding:0 20px}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+    @media (max-width: 900px){
+      .grid{grid-template-columns:1fr}
+    }
+    .card{background:var(--card);border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,.08);padding:22px;border:1px solid #eee}
+    .badge{display:inline-block;background:#e9f0ff;color:#2b58ff;padding:6px 12px;border-radius:999px;font-size:0.85rem;margin-right:8px}
+    .section-title{margin:0 0 16px;font-size:1.4rem}
+    ul{margin:0;padding-left:20px}
+    .gallery{display:flex;gap:12px;flex-wrap:wrap}
+    .gallery img{width:140px;height:105px;object-fit:cover;border-radius:8px;border:1px solid #ddd}
+    footer{text-align:center;color:var(--muted);padding:30px 10px;border-top:1px solid #eee;margin-top:40px}
+    nav a{color:white;text-decoration:none;margin:0 8px}
+    nav{display:flex;justify-content:center;gap:12px;margin-top:8px}
+    .cta{display:inline-block;background:var(--accent);color:white;padding:12px 18px;border-radius:999px;text-decoration:none;margin-top:12px}
+    .muted{color:var(--muted)}
+    table{width:100%;border-collapse:collapse}
+    th,td{padding:8px;border-bottom:1px solid #ddd;text-align:left}
+    .input, .select{padding:8px;border-radius:6px;border:1px solid #ccc;width:100%;box-sizing:border-box}
+    .row{display:flex;gap:12px;flex-wrap:wrap}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>BulldogFamille – Lignée Bulldog Français</h1>
+    <p>Loony, Charly et les chiots – page simple</p>
+    <nav aria-label="Navigation principale">
+      <a href="#about" style="color:white;text-decoration:underline">À propos</a>
+      <a href="#lignage" style="color:white;text-decoration:underline">Lignage</a>
+      <a href="#reproducteur" style="color:white;text-decoration:underline">Reproducteur</a>
+      <a href="#vaccination" style="color:white;text-decoration:underline">Vaccination</a>
+      <a href="#parents" style="color:white;text-decoration:underline">Parents</a>
+      <a href="#contact" style="color:white;text-decoration:underline">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="about" class="grid" aria-labelledby="about-title">
+      <div class="card" style="min-height:240px">
+        <span class="badge">Chiot</span><span class="badge" style="background:#e6fff0;color:#0a7a50">Lignée Confirmée</span>
+        <h2 id="about-title" style="margin-bottom:8px">À propos de Loony</h2>
+        <p>Loony est un bulldog français affectueux et robuste. Cette page présente sa lignée et les pedigrees.</p>
+        <p class="muted" style="margin-top:8px">Objectif: transparence sur les reproducteurs, les pedigrees et les tests de santé.</p>
+      </div>
+
+      <div class="card" aria-labelledby="health-title">
+        <h2 id="health-title" style="margin-top:0">Santé & Tests</h2>
+        <ul>
+          <li>Test de dysplasie des hanches</li>
+          <li>Tests génétiques disponibles sur demande</li>
+          <li>Amélioration continue de la lignée</li>
+        </ul>
+        <a href="#contact" class="cta">Me contacter</a>
+      </div>
+    </section>
+
+    <section id="lignage" class="grid" aria-labelledby="lignage-title" style="margin-top:20px">
+      <div class="card" style="min-height:180px">
+        <h2 id="lignage-title" class="section-title" style="margin:0 0 8px">Lignage de Loony</h2>
+        <p>Loony descend d’une lignée stable et confirmée.</p>
+        <ul>
+          <li>Ascendants: A et B</li>
+          <li>Caractère: sociable</li>
+          <li>Morphologie: compacte</li>
+        </ul>
+      </div>
+
+      <div class="card" id="reproducteur" aria-labelledby="reproducteur-title">
+        <h2 id="reproducteur-title" class="section-title" style="margin:0 0 8px">Reproducteur mâle: Charly</h2>
+        <div class="row" style="align-items:center; gap:12px;">
+          <img src="IMG_CHARY.jpg" alt="Charly, reproducteur mâle" style="width:100%;max-width:320px;border-radius:8px">
+          <div>
+            <strong>Charly</strong><br/>
+            Race: Bulldog Français – Mâle reproducteur
+            <div style="margin-top:8px;">
+              Bébé mâle: non défini
+            </div>
+          </div>
+        </div>
+        <p>Charly est sélectionné pour son tempérament stable et sa santé.</p>
+        <ul>
+          <li>Pedigree vérifié</li>
+          <li>Dépistages: optimal</li>
+          <li>Tempérament adapté</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="parents" class="card" aria-labelledby="parents-title" style="margin-top:20px">
+      <h2 id="parents-title" class="section-title" style="margin:0 0 8px">Parents</h2>
+      <div class="row" style="gap:12px;flex-wrap:wrap;">
+        <div class="card" style="flex:1 1 260px;">
+          <h3 style="margin:0 0 8px">Maman: Loony</h3>
+          <img src="IMG_LOONY.jpg" alt="Loony - maman Bulldog Français" style="width:100%;border-radius:8px">
+          <p>Race: Bulldog Français • Femelle</p>
+        </div>
+
+        <div class="card" style="flex:1 1 260px;">
+          <h3 style="margin:0 0 8px">Père: Charly</h3>
+          <img src="IMG_CHARY.jpg" alt="Charly - papa reproducteur" style="width:100%;border-radius:8px">
+          <p>Race: Bulldog Français • Mâle reproducteur</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="vaccination" class="card" aria-labelledby="vaccination-title" style="margin-top:20px">
+      <h2 id="vaccination-title" class="section-title" style="margin:0 0 8px">Vaccination & Suivi des Chiots</h2>
+      <p>Plan de vaccination et suivi pour les chiots (placeholders).</p>
+
+      <div class="row" style="margin-bottom:12px;">
+        <div class="card" style="flex:1 1 260px;"><strong>Chiot 1</strong><p>Nom: Loony-J1</p><p>Âge: 0-8 semaines</p></div>
+        <div class="card" style="flex:1 1 260px;"><strong>Chiot 2</strong><p>Nom: Loony-J2</p><p>Âge: 0-8 semaines</p></div>
+        <div class="card" style="flex:1 1 260px;"><strong>Chiot 3</strong><p>Nom: Loony-J3</p><p>Âge: 0-8 semaines</p></div>
+        <div class="card" style="flex:1 1 260px;"><strong>Chiot 4</strong><p>Nom: Loony-J4</p><p>Âge: 0-8 semaines</p></div>
+        <div class="card" style="flex:1 1 260px;"><strong>Chiot 5</strong><p>Nom: Loony-J5</p><p>Âge: 0-8 semaines</p></div>
+      </div>
+
+      <table aria-label="Plan de vaccination par chiot" style="margin-top:8px">
+        <thead><tr><th>Chiot</th><th>Vaccin</th><th>Âge recommandé</th><th>Statut</th><th>Prochain rappel</th></tr></thead>
+        <tbody id="vaccination-table-body">
+          <tr><td>Loony-J1</td><td>Vaccin anti-rabique</td><td>8 semaines</td><td>À faire</td><td>–</td></tr>
